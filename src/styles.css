@@ -1,0 +1,304 @@
+/* Minimal utility CSS to approximate Tailwind-like classes used in components */
+:root {
+  --blue-50: #eff6ff;
+  --green-50: #ecfdf5;
+  --purple-50: #faf5ff;
+  --orange-50: #fff7ed;
+  --blue-600: #2563eb;
+  --green-600: #16a34a;
+  --purple-600: #7c3aed;
+  --orange-600: #ea580c;
+  --gray-900: #111827;
+  --gray-700: #374151;
+  --gray-600: #4b5563;
+  --gray-500: #6b7280;
+  --gray-300: #d1d5db;
+  --gray-200: #e5e7eb;
+  --gray-50: #f9fafb;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+.bg-gradient-to-br {
+  background: linear-gradient(135deg, var(--blue-50), var(--green-50));
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.max-w-6xl {
+  max-width: 72rem;
+}
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+.text-center {
+  text-align: center;
+}
+.mb-8 {
+  margin-bottom: 2rem;
+}
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+.mb-4 {
+  margin-bottom: 1rem;
+}
+.mt-4 {
+  margin-top: 1rem;
+}
+.text-4xl {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+.text-xl {
+  font-size: 1.25rem;
+}
+.text-lg {
+  font-size: 1.125rem;
+}
+.font-bold {
+  font-weight: 700;
+}
+.font-semibold {
+  font-weight: 600;
+}
+.text-gray-900 {
+  color: var(--gray-900);
+}
+.text-gray-600 {
+  color: var(--gray-600);
+}
+.text-gray-700 {
+  color: var(--gray-700);
+}
+.text-gray-500 {
+  color: var(--gray-500);
+}
+.text-blue-600 {
+  color: var(--blue-600);
+}
+.text-green-600 {
+  color: var(--green-600);
+}
+.text-purple-600 {
+  color: var(--purple-600);
+}
+
+.bg-white {
+  background: #fff;
+}
+.bg-blue-50 {
+  background: var(--blue-50);
+}
+.bg-green-50 {
+  background: var(--green-50);
+}
+.bg-purple-50 {
+  background: var(--purple-50);
+}
+.bg-orange-50 {
+  background: var(--orange-50);
+}
+
+.rounded-lg {
+  border-radius: 0.75rem;
+}
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08),
+    0 4px 6px -2px rgba(0, 0, 0, 0.04);
+}
+.border {
+  border: 1px solid var(--gray-300);
+}
+.border-gray-200 {
+  border-color: var(--gray-200);
+}
+.border-gray-300 {
+  border-color: var(--gray-300);
+}
+.border-gray-200 {
+  border-color: var(--gray-200);
+}
+
+.p-3 {
+  padding: 0.75rem;
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+.flex {
+  display: flex;
+}
+.grid {
+  display: grid;
+}
+.items-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.gap-2 {
+  gap: 0.5rem;
+}
+.gap-3 {
+  gap: 0.75rem;
+}
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.md\:grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.space-y-2 > * + * {
+  margin-top: 0.5rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.flex-1 {
+  flex: 1;
+}
+.w-4 {
+  width: 1rem;
+}
+.h-4 {
+  height: 1rem;
+}
+.rounded-full {
+  border-radius: 9999px;
+}
+.text-red-600 {
+  color: #dc2626;
+}
+.text-red-700 {
+  color: #b91c1c;
+}
+.text-red-800 {
+  color: #991b1b;
+}
+.text-green-700 {
+  color: #15803d;
+}
+.text-blue-700 {
+  color: #1d4ed8;
+}
+.text-purple-700 {
+  color: #6b21a8;
+}
+.text-yellow-700 {
+  color: #b45309;
+}
+
+.bg-blue-600 {
+  background: var(--blue-600);
+  color: #fff;
+}
+.bg-green-600 {
+  background: var(--green-600);
+  color: #fff;
+}
+.bg-purple-600 {
+  background: var(--purple-600);
+  color: #fff;
+}
+.bg-gray-200 {
+  background: var(--gray-200);
+}
+.bg-gray-50 {
+  background: var(--gray-50);
+}
+
+.button-like {
+  cursor: pointer;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+}
+
+/* small helpers for hover/active states */
+button:hover {
+  opacity: 0.95;
+}
+
+/* badges */
+.badge {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+}
+.bg-red-100 {
+  background: #fee2e2;
+  color: #9f1239;
+}
+.bg-yellow-100 {
+  background: #fffbeb;
+  color: #92400e;
+}
+.bg-green-100 {
+  background: #ecfccb;
+  color: #166534;
+}
+.bg-blue-100 {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+.bg-purple-100 {
+  background: #f3e8ff;
+  color: #5b21b6;
+}
+.bg-orange-100 {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+/* simple responsive */
+@media (min-width: 768px) {
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
